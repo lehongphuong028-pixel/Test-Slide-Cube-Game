@@ -1,1 +1,5 @@
-Thử nghiệm game về việc 1 khối vuông đang trượt trên đường thẳng để né chướng ngại vật phía trước
+Đây là một sản phẩm thử nghiệm về game theo dạng vật thể sẽ chuyển động theo một đường thẳng và tránh né vật thể phía trước
+
+Cập nhật: game hiện tại chưa được thiết kế hoàn chỉnh
+
+-End-
